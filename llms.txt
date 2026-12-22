@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+
+# Dynamsoft License Server
+
+> This Layer URL: https://www.dynamsoft.com/license-server/docs/
+
+This documentation covers Dynamsoft License Server (DLS). DLS manages and distributes the online licenses of Dynamsoft products.
+
+## LLM Guidance
+
+- A client acquires an online license from DLS at runtime. A client uses an offline license without DLS. See [the licensing FAQ](https://www.dynamsoft.com/license-server/docs/about/licenseFAQ.md).
+- The license key of an online license tells the license client in a Dynamsoft product how to connect to DLS. Each of these keys belongs to one project. See [the terms](https://www.dynamsoft.com/license-server/docs/about/terms.md).
+- A project groups license items. Its optional validation field and session password protect them. See [project configuration](https://www.dynamsoft.com/license-server/docs/common/project.md).
+
+## Pages
+
+{% for article in site.pages %}{% if article.title %}{% if article.url contains '/about/' or article.url contains '/common/' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}{% endif %}
+{% endfor %}
