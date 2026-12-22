@@ -12,6 +12,7 @@ description: Documentation Homepage
     - [Terms]({{site.about}}terms.html)
     - [License Options]({{site.about}}licensetypes.html)
     - [Activate A License]({{site.about}}activate.html)
+    - [Security FAQs]({{site.about}}security.html)
     - [FAQs]({{site.about}}licensefaq.html)
 * [Self-Hosted]({{site.selfhosted}}index.html)
     - [Install DLS on Windows]({{site.selfhosted}}DLSonwindows.html)
