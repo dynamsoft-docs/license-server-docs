@@ -29,3 +29,5 @@ Activation is a critical step when using DLS. Please see [how to activate a lice
 ## FAQ
 
 You can also check out the [frequently asked questions]({{site.about}}licensefaq.html).
+
+To learn what an online license sends to DLS and how to protect your license, see the [Security FAQ]({{site.about}}security.html).
